@@ -1486,6 +1486,10 @@ export default function AutoDiagram1({
             : data?.T0_set_point_in_paddy_aeging_mode,
           data?.T0_set_point_in_grain_chilling_mode,
           data?.T0_set_point_in_paddy_aeging_mode,
+          // Some tables (e.g. GTPL-139) store the T0 setpoint under T1_set_point_in_* names
+          isGrainChilling
+            ? data?.T1_set_point_in_grain_chilling_mode
+            : data?.T1_set_point_in_paddy_aeging_mode,
           ts1Val,
         )
       : pickVal(
