@@ -139,6 +139,13 @@ export const ALL_DEVICES: Device[] = [
       chillerModel: "gT-60T",
     },
     {
+      name: "GTPL-173-gT-60T-S7-1200",
+      location: "Philippines",
+      image: "/images/200.jpg",
+      plc: "S7-1200",
+      chillerModel: "gT-60T",
+    },
+    {
       name: "GTPL-119-gT-180E-S7-1200",
       location: "Germany",
       image: "/images/1200.jpg",

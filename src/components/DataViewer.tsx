@@ -59,6 +59,11 @@ const TABLE_CONFIG = {
     type: "S7-1200",
     location: "Telangana",
   },
+  GTPL_173_GT_60T_S7_1200: {
+    name: "GTPL-173 (S7-1200)",
+    type: "S7-1200",
+    location: "Philippines",
+  },
   GTPL_114_GT_140E_S7_1200: {
     name: "GTPL-114 (S7-1200)",
     type: "S7-1200",

@@ -172,6 +172,7 @@ class MachineRegistry:
             'GTPL_145_GT_450T_S7_1200',
             'GTPL_148_GT_450T_S7_1200',
             'GTPL_149_GT_60T_S7_1200',
+            'GTPL_173_GT_60T_S7_1200',
             'GTPL_154_GT_650T_S7_1200',
             'GTPL_155_GT_650T_S7_1200',
             'GTPL_159_GT_650T_S7_1200',

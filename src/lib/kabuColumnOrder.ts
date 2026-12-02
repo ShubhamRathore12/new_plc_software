@@ -49,6 +49,7 @@ export const KABU_COLUMN_ORDER: Record<string, string[]> = {
   'GTPL_115_GT_180E_S7_1200': parseColumns(GTPL_114_140E_cols),
   'GTPL_118_GT_60T_S7_1200': parseColumns(GTPL_60T_cols),
   'GTPL_149_GT_60T_S7_1200': parseColumns(GTPL_60T_cols),
+  'GTPL_173_GT_60T_S7_1200': parseColumns(GTPL_60T_cols),
   'GTPL_119_GT_180E_S7_1200': parseColumns(GTPL_114_140E_cols),
   'GTPL_120_GT_180E_S7_1200': parseColumns(GTPL_114_140E_cols),
   'GTPL_141_GT_140E_S7_1200': parseColumns(GTPL_114_140E_cols),

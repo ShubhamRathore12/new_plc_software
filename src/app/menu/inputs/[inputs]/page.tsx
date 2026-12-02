@@ -17,7 +17,7 @@ export default function InputsPage() {
   const { inputs } = useParams();
   const device = inputs?.toString();
 
-  const isGTPL118 = device === "GTPL-118-gT-60T-S7-200" || device === "GTPL-149-gT-60T-S7-1200";
+  const isGTPL118 = device === "GTPL-118-gT-60T-S7-200" || device === "GTPL-149-gT-60T-S7-1200" || device === "GTPL-173-gT-60T-S7-1200";
   const isGT80E = !isGTPL118 && ['108', '109', '110', '111', '112', '113'].some(code => device?.includes(code));
   const isGtpl122 = ['122', '121', '133', '154', '155', '131','068','104','081','105',
     '159','160','161','162','163','164','165','166','167','168','169','170','171','172'].some(code => device?.includes(code))

@@ -807,7 +807,7 @@ export default function AutoDiagram1({
     normalizedMachineName.includes(n),
   );
   // GTPL-149 (60T) — reports Condenser_fan_speed / T1_set_point / T0_T1_set_point / Static_pressure
-  const isGTPL149Machine = normalizedMachineName.includes("GTPL-149");
+  const isGTPL149Machine = normalizedMachineName.includes("GTPL-149") || normalizedMachineName.includes("GTPL-173");
   // GTPL-159 … GTPL-172 (650T) — report an analog Condenser_fan_speed (%) and a
   // Static_pressure (Pa) tag, so show a fan-speed % label and a static-pressure badge.
   const is159to172Machine = [
@@ -1006,6 +1006,7 @@ export default function AutoDiagram1({
     "GTPL-156-gT-450T-S7-1200",
     "GTPL-157-gT-450T-S7-1200",
     "GTPL-149-gT-60T-S7-1200",
+    "GTPL-173-gT-60T-S7-1200",
     // "GTPL-061-gT-450T-S7-1200",
   ].some((name) => machineName.includes(name));
 
@@ -1015,6 +1016,7 @@ export default function AutoDiagram1({
     "GTPL-124-gT-450T-S7-1200",
     "GTPL-118-gT-60T-S7-200",
     "GTPL-149-gT-60T-S7-1200",
+    "GTPL-173-gT-60T-S7-1200",
     "GTPL-108-gT-40E-P-S7-200",
     "GTPL-109-gT-40E-P-S7-200",
     "GTPL-110-gT-40E-P-S7-200",
