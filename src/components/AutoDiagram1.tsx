@@ -1492,6 +1492,9 @@ export default function AutoDiagram1({
           isGrainChilling
             ? data?.T1_set_point_in_grain_chilling_mode
             : data?.T1_set_point_in_paddy_aeging_mode,
+          // GTPL-118 has no T0_set_point column — its T0 setpoint is stored as T1_set_point.
+          // Without this, the fallback below shows the live T0 reading as the setpoint.
+          data?.T1_set_point,
           ts1Val,
         )
       : pickVal(
